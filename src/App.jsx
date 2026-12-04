@@ -8,7 +8,7 @@ import Hero from "./components/Hero";
 import LogoCloud from "./components/LogoCloud";
 import PricingCard from "./components/PricingCard";
 import Stats from "./components/Stats";
-import Testimonials from "./components/Testimonials/TestimonialsGrid";
+import Testimonials from "./components/testimonials/TestimonialsGrid";
 
 function App() {
     return (

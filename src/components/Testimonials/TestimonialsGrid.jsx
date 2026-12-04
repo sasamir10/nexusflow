@@ -18,7 +18,6 @@ export default function TestimonialsGrid() {
                     </p>
                 </div>
 
-                {/* Testimonials Card */}
                 <TestimonialsCard />
             </div>
         </section>
