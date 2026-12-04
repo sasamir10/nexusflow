@@ -1,3 +1,4 @@
+import RightArrow from "../assets/icons/arrow-right.svg";
 import Check from "../assets/icons/check.svg";
 import Globe from "../assets/icons/globe.svg";
 import Sparkles from "../assets/icons/sparkles.svg";
@@ -201,7 +202,7 @@ export default function Features() {
                             >
                                 <span>Read the Velocity Benchmark Report</span>
                                 <img
-                                    src="assets/icons/arrow-right.svg"
+                                    src={RightArrow}
                                     alt=""
                                     className="w-3.5 h-3.5 invert"
                                 />

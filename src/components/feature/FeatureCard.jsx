@@ -1,8 +1,10 @@
-export default function FeatureCard({ cards }) {
+import { featureData } from "../../data/featureData";
+
+export default function FeatureCard() {
     return (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-neutral-800 border border-neutral-800 rounded-xl overflow-hidden">
             {/* cards */}
-            {cards.map((card) => (
+            {featureData.map((card) => (
                 <div className="p-8 bg-geist-surface hover:bg-geist-card transition-colors group">
                     <div className="w-10 h-10 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-white mb-6">
                         <img

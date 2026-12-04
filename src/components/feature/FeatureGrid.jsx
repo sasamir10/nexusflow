@@ -1,9 +1,7 @@
-import { useState } from "react";
-import { featureData } from "../../data/featureData";
 import FeatureCard from "./FeatureCard";
 
 export default function FeatureGrid() {
-    const [cards, setCard] = useState(featureData);
+    // const [cards, setCard] = useState(featureData);
 
     return (
         <section
@@ -25,7 +23,7 @@ export default function FeatureGrid() {
                     </p>
                 </div>
 
-                <FeatureCard cards={cards} />
+                <FeatureCard />
             </div>
         </section>
     );
