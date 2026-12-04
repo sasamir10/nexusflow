@@ -1,6 +1,6 @@
 import CTABanner from "./components/CTABanner";
 import FAQ from "./components/FAQ";
-import FeatureGrid from "./components/FeatureGrid";
+import FeatureGrid from "./components/feature/FeatureGrid";
 import Features from "./components/Features";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
@@ -14,15 +14,19 @@ function App() {
     return (
         <div className="bg-black text-geist-foreground font-sans antialiased selection:bg-white selection:text-black overflow-x-clip">
             <Header />
-            <Hero />
-            <LogoCloud />
-            <FeatureGrid />
-            <Features />
-            <Stats />
-            <Testimonials />
-            <PricingCard />
-            <FAQ />
-            <CTABanner />
+
+            <main>
+                <Hero />
+                <LogoCloud />
+                <FeatureGrid />
+                <Features />
+                <Stats />
+                <Testimonials />
+                <PricingCard />
+                <FAQ />
+                <CTABanner />
+            </main>
+
             <Footer />
         </div>
     );

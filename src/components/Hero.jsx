@@ -1,9 +1,9 @@
-import ArrowRight from "../assets/icons/arrow-right.svg";
-import Copy from "../assets/icons/copy.svg";
-import Globe from "../assets/icons/globe.svg";
-import Avatar_1 from "../assets/images/avatar-1.svg";
-import Avatar_2 from "../assets/images/avatar-2.svg";
-import Avatar_3 from "../assets/images/avatar-3.svg";
+import ArrowRight from "@/assets/icons/arrow-right.svg";
+import Copy from "@/assets/icons/copy.svg";
+import Globe from "@/assets/icons/globe.svg";
+import Avatar_1 from "@/assets/images/avatar-1.svg";
+import Avatar_2 from "@/assets/images/avatar-2.svg";
+import Avatar_3 from "@/assets/images/avatar-3.svg";
 
 export default function Hero() {
     return (

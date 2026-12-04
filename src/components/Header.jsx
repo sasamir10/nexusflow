@@ -1,7 +1,7 @@
-import RightArrow from "../assets/icons/arrow-right.svg";
-import Close from "../assets/icons/close.svg";
-import Logo from "../assets/icons/logo.svg";
-import Menu from "../assets/icons/menu.svg";
+import RightArrow from "@/assets/icons/arrow-right.svg";
+import Close from "@/assets/icons/close.svg";
+import Logo from "@/assets/icons/logo.svg";
+import Menu from "@/assets/icons/menu.svg";
 
 export default function Header() {
     return (

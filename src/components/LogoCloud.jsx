@@ -1,9 +1,9 @@
-import Acme from "../assets/logos/acme.svg";
-import CloudForge from "../assets/logos/cloudforge.svg";
-import DevMatrix from "../assets/logos/devmatrix.svg";
-import Liner from "../assets/logos/linear.svg";
-import NovaSphere from "../assets/logos/novasphere.svg";
-import Pulse from "../assets/logos/pulse.svg";
+import Acme from "@/assets/logos/acme.svg";
+import CloudForge from "@/assets/logos/cloudforge.svg";
+import DevMatrix from "@/assets/logos/devmatrix.svg";
+import Liner from "@/assets/logos/linear.svg";
+import NovaSphere from "@/assets/logos/novasphere.svg";
+import Pulse from "@/assets/logos/pulse.svg";
 
 export default function LogoCloud() {
     return (

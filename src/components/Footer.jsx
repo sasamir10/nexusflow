@@ -1,7 +1,7 @@
-import Discord from "../assets/icons/discord.svg";
-import Github from "../assets/icons/github.svg";
-import Logo from "../assets/icons/logo.svg";
-import Twitter from "../assets/icons/twitter.svg";
+import Discord from "@/assets/icons/discord.svg";
+import Github from "@/assets/icons/github.svg";
+import Logo from "@/assets/icons/logo.svg";
+import Twitter from "@/assets/icons/twitter.svg";
 
 export default function Footer() {
     return (
