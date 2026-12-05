@@ -1,8 +1,14 @@
 import RightArrow from "../assets/icons/arrow-right.svg";
 import Check from "../assets/icons/check.svg";
 
+const pricingIcons = {
+    benefitIcon: Check,
+    actionIcon: RightArrow,
+};
+
 export const pricingData = [
     {
+        ...pricingIcons,
         title: "Hobby",
         details: "For individual builders and personal projects",
         price: "$0",
@@ -14,11 +20,11 @@ export const pricingData = [
             "Community Support",
         ],
         plan: "Start Free",
-        image: Check,
-        image2: RightArrow,
     },
     {
+        ...pricingIcons,
         title: "Pro",
+        featured: true,
         details: "For fast-moving engineering teams and scaleups",
         price: "$20",
         time: "/ user / month",
@@ -30,10 +36,9 @@ export const pricingData = [
             "Priority 24/7 SLA Support",
         ],
         plan: "Upgrade to Pro",
-        image: Check,
-        image2: RightArrow,
     },
     {
+        ...pricingIcons,
         title: "Enterprise",
         details: "For mission-critical compliance & security",
         price: "Custom",
@@ -44,7 +49,5 @@ export const pricingData = [
             "Dedicated Technical Architect",
         ],
         plan: "Contact Sales",
-        image: Check,
-        image2: RightArrow,
     },
 ];

@@ -6,7 +6,7 @@ import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import LogoCloud from "./components/LogoCloud";
-import PricingCard from "./components/PricingCard";
+import PricingCard from "./components/pricing-card/PricingGrid";
 import Stats from "./components/Stats";
 import Testimonials from "./components/testimonials/TestimonialsGrid";
 
